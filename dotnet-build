@@ -89,6 +89,8 @@ build_sdk() {
             sdk_build_flags+=(--branding release)
         elif [ "$sdk_major_version" -eq 10 ] && [ "$sdk_patch_version" -ge 200 ]; then
             sdk_build_flags+=(--branding release)
+        elif [ "$sdk_major_version" -eq 11 ] && [ "$sdk_patch_version" -ge 100 ]; then
+            sdk_build_flags+=(--branding release)
         else
             sdk_build_flags+=(--branding rtm)
         fi
