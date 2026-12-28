@@ -4,6 +4,9 @@ on:
       - main
   pull_request:
 
+permissions:
+  packages: read
+
 jobs:
   lint:
     runs-on: ubuntu-latest
